@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use SuPeR fit kinetics 1:1, please cite this software."
+title: "SuPeR fit kinetics 1:1"
+type: software
+version: "1.0"
+repository-code: "https://github.com/Dong-50/SuPeR-fit-kinetics-1-1"
+authors:
+  - family-names: Liu
+    given-names: Yidong
+    orcid: "https://orcid.org/0009-0001-4400-7306"
+  - family-names: Li
+    given-names: Jiachen
+    orcid: "https://orcid.org/0009-0005-4611-1587"

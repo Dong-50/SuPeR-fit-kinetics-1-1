@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "super-fit-kinetics-1-1"
+version = "1.0"
+description = "SuPeR fit kinetics 1:1 | single-injection 1:1 kinetics, QC and ranked fits"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy==1.26.4",
+    "numba==0.59.0",
+    "llvmlite==0.42.0",
+    "openpyxl>=3.1,<4"
+]
+[project.scripts]
+super-fit = "spr1.app:main"
+
+[tool.setuptools]
+packages = ["spr1"]
+
+[tool.setuptools.package-data]
+spr1 = ["LICENSE_AMD.txt"]
